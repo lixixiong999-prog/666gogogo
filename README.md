@@ -1,112 +1,73 @@
-> ⬇️ **[下载 v1.0 安装包 / Download v1.0 — 666.Super.Crawler.exe](https://github.com/lixixiong999-prog/666gogogo/releases/tag/v1.0)** ｜ [全部附件 / All assets](https://github.com/lixixiong999-prog/666gogogo/releases/tag/v1.0)
+# 666gogogo（666 爬虫）— Windows 多平台本地资料采集与整理工具
 
-666爬虫 · 爬虫工具 · crawler · web scraper · spider · 666 Super Crawler
+> **官方下载与校验页**：[https://www.666gogogo.com/crawler/](https://www.666gogogo.com/crawler/) ｜ [English Page](https://www.666gogogo.com/en/crawler/)  
+> **授权说明**：**闭源免费 · 仅限个人非商用 · 禁止修改、二次分发、商业用途或反编译** · © 2026 BLACKPHANTOM LLC
 
----
-
-# 🕷️ 666gogogo —— 个人非商用的爬虫天花板
-> **本次更新**：修复了英文界面语言显示的部分问题，并做了一些细节优化。
-> **This update:** fixed some language display issues in the English interface, plus minor refinements.
-
-**当今的天花板，不是之一。** 一台电脑，11 大平台的信息一网打尽——搜得到、抓得全、存得下、导得出、理得清。
-
-## 🔥 平台覆盖
-
-**国内 7 大平台**：小红书 · 抖音 · 快手 · B站 · 微博 · 知乎 · 贴吧
-- 快手 / B站 / 贴吧：免登录直接搜（贴吧第一次拖一次滑块，仅此一次）
-- 小红书 / 抖音 / 微博 / 知乎：首次扫码登录一次，之后长期有效
-
-**海外 4 大平台**：YouTube（免登录）· TikTok · Facebook · X
-**获客渠道**：海外企业搜索（按国家 / 城市）· 官网找邮箱 · 中国制造网 · 各外包接单网站
-
-## 📦 抓到什么
-
-标题、正文、作者、作者ID、发布时间、点赞 / 收藏 / 评论数 / 分享、IP属地、链接……各平台有的都有。
-- 勾「抓评论」：评论人、内容、时间、点赞、回复数、IP属地一并抓取，导出时单独一张评论表
-- 勾「文字＋图片视频」：图片视频自动下载到本机（B站直接存成能播放的 MP4）
-
-抓取在后台静默进行，不占你的屏幕；只有需要你动手时（扫码登录、拖滑块验证）浏览器才弹出来，弄完自动缩回去，**已经抓到的绝不丢**。
-
-## 🧠 能干什么
-
-- **资料库**：全部搜索结果合成一张表，同一条链接只留一次，按来源 / 时间 / 搜索批次筛选
-- **一键导出表格**（结果表 + 评论表）
-- **AI 整理结果（666gogogo指挥官）**：整理成表 / 挑出工厂和供应商 / 找价格 / 总结要点——每一行都核对过来源，对不上的直接丢掉，绝不编造
-- **AI 改写 · AI 回信规则 · 自动发邮件 · 自动发布**
-- **＋加新来源**：填个名称和网址，自动找到搜索框、试搜一次接通；666 接好的新网站自动下发到所有用户的软件里，打开就有，不用重装
-- 搜到的信息只存在你自己的电脑上，超过 7 天自动清理（要长期留的导出表格）
-
-## 💰 永久免费 · 无订阅 · 无隐藏收费
-
-- **软件永久免费**：搜索、抓取、下载、导出全部在本机免费跑
-- **没有订阅、没有强制收费、没有任何隐藏收费**
-- AI 功能（整理结果 / AI 改写 / 智能体 / AI 邮件）走 666AI：**每天自动更新免费额度，足够一般普通人一天的用量**
-- 超出免费额度的部分，自行支付所消耗的 OpenAI - GPT6的Token 费用即可
-- **不想支付任何费用？** 免费额度用完之后不用 AI 功能就行——抓取、下载、导出照常免费用，不受任何影响
-
-## 🚀 安装（1 分钟）
-
-1. 下载 `666.Super.Crawler.exe`，双击安装，一路下一步，不用管理员权限
-2. 首次打开填入 666 网站的 API KEY（sk- 开头）：www.666gogogo.com
-3. 电脑上装有 Chrome 最好（没装会自动用 Edge）；海外平台需要电脑能上外网
-4. 完整性校验：见 `SHA256.txt`
-
----
-**个人非商用 · 禁止商业用途、复制、反编译**
-版权所有 © 2026 BLACKPHANTOM LLC
-<img width="2079" height="1200" alt="_贴图_搜索" src="https://github.com/user-attachments/assets/09fa0580-fc39-4e5d-9f99-8c5b245a9053" />
-<img width="2079" height="1200" alt="_贴图_邮件" src="https://github.com/user-attachments/assets/6498f5ba-e46d-4e5d-8983-67e5f764640b" />
-
+一款运行在你自己电脑上的 Windows 桌面工具，覆盖 11 个主流中文与海外内容平台，用于**个人学习研究、热点观察、创作者内容整理与资料备份**。采集、下载、去重、导出 Excel/CSV 全部在本地免费运行。
 
 ---
 
-# 🇬🇧 English — 666gogogo: The Ceiling of Personal Non-Commercial Crawlers
+## 🛡️ 安全、隐私与信任说明（必看）
 
-**The ceiling of today — not one of them.** One computer, 11 major platforms, all the information at your fingertips — search it, capture it, store it, export it, make sense of it.
+因为本软件为**闭源免费软件**（保护核心逻辑与反滥用），任何人在安装前都应该先核实安全性。我们把能验证的全部放在明处：
 
-## 🔥 Platform Coverage
-
-**7 major Chinese platforms**: Xiaohongshu (RED) · Douyin · Kuaishou · Bilibili · Weibo · Zhihu · Tieba
-- Kuaishou / Bilibili / Tieba: search without login (Tieba shows one slider check on first use, just once)
-- Xiaohongshu / Douyin / Weibo / Zhihu: scan a QR code once on first use, stays valid afterwards
-
-**4 overseas platforms**: YouTube (no login) · TikTok · Facebook · X
-**Lead channels**: overseas business search (by country / city) · find emails on any website · Made-in-China · freelance marketplaces
-
-## 📦 What You Get
-
-Title, body, author, author ID, publish time, likes / saves / comments / shares, IP region, links... whatever the platform has.
-- Tick "grab comments": commenter, content, time, likes, replies, IP region — exported as a separate comment sheet
-- Tick "Text + images & videos": media auto-downloaded to your PC (Bilibili saved as directly playable MP4)
-
-Crawling runs silently in the background — no screen clutter. The browser only pops up when your hands are needed (QR login, slider checks), then tucks itself away. **Nothing already captured is ever lost.**
-
-## 🧠 What It Can Do
-
-- **Library**: every search result in one table, de-duplicated by link, filter by source / time / search batch
-- **One-click export** (results sheet + comments sheet)
-- **AI organizing (666gogogo Commander)**: turn results into a table / pick out factories & suppliers / find prices / summarize — every row verified against its source, mismatches dropped, nothing invented
-- **AI rewriting · AI reply rules · auto email · auto publish**
-- **＋Add new source**: type a name and a URL, it finds the search box and test-searches to hook it up; new sites connected by 666 are pushed to every user's app automatically — no reinstall
-- Everything is stored only on your own PC, auto-cleaned after 7 days (export what you want to keep)
-
-## 💰 Free Forever · No Subscription · No Hidden Fees
-
-- **Free forever**: search, crawl, download and export all run locally for free
-- **No subscription, no forced payment, no hidden fees**
-- AI features (organizing / AI rewriting / agents / AI email) run on 666AI: **a free quota refreshed automatically every day — enough for an ordinary person's daily use**
-- Anything beyond the free quota: simply pay for the OpenAI - GPT6 tokens you consume
-- **Don't want to pay anything?** Just stop using AI features once the free quota runs out — crawling, downloading and exporting stay free and unaffected
-
-## 🚀 Install (1 minute)
-
-1. Download `666.Super.Crawler.exe`, double-click and follow the wizard — no admin rights required
-2. On first launch, paste your API KEY (starts with sk-) from the 666 website: www.666gogogo.com
-3. Chrome recommended (falls back to Edge automatically); overseas platforms need internet access
-4. Integrity check: see `SHA256.txt`
+1. **所有登录态与抓到的数据只存你本机**：扫码登录后的 Cookie、抓取记录、下载的视频与导出的表格**全部只保存在你自己的电脑硬盘**（超过 7 天自动清理），不上传到我们的服务器。
+2. **唯一会联网到我们服务器的场景**：仅在**身份校验**及你主动点击「AI 整理 / 改写」等功能时，才会使用你**自己账号填入的 API Key** 请求 `www.666gogogo.com`。
+3. **支持沙盒独立试用**：建议在 **Windows Sandbox（自带沙盒）或虚拟机**里先试用确认后再日常使用（软件禁止反编译或协议提取，详见安装目录 `许可协议.txt`）。
+4. **安装包校验（SHA256）**：
+   - 文件名：`666.Super.Crawler.exe`（`102.8 MB`）
+   - `SHA256`：`65C80BD0E28CD45D4F363B8EE6A3B03D9D6B0F318F840F97B79F1811200EF3B3`
+   - Windows PowerShell 自检命令：
+     ```powershell
+     Get-FileHash .\666.Super.Crawler.exe -Algorithm SHA256
+     ```
+5. **VirusTotal 查杀查询**：[按该 SHA256 查询公开扫描页](https://www.virustotal.com/gui/file/65C80BD0E28CD45D4F363B8EE6A3B03D9D6B0F318F840F97B79F1811200EF3B3)（若暂未显示记录，可在下载后核对上述官方 SHA256 或自行上传查杀；如遇个别小杀软因 Python/Nuitka 打包特征产生误报，请核对哈希一致后再决定是否放行）。
+6. **关于 Windows SmartScreen 提示**：当前版本暂未办理 Windows 代码签名证书，首次双击时系统可能会弹出「未知发布者」蓝色提示框；核对 SHA256 与官网下载页完全一致后可自行选择运行。后续将推进正式公司代码签名以消除系统警告。
 
 ---
-**Personal non-commercial use · Commercial use, copying and decompilation prohibited**
-Copyright © 2026 BLACKPHANTOM LLC
-<img width="2079" height="1200" alt="_贴图_搜索_EN" src="https://github.com/user-attachments/assets/0c78dcac-7987-43f3-b8f7-eae4d9fbfdf2" />
-<img width="2079" height="1200" alt="_贴图_邮件_EN" src="https://github.com/user-attachments/assets/fd3a6b27-ffd3-4e28-9015-2b7b4ff86a9e" />
+
+## ✨ 功能概览
+
+- **国内 7 平台**：小红书 · 抖音 · 快手 · B站 · 微博 · 知乎 · 贴吧（快手 / B站 / 贴吧免登录直搜；其余平台首次扫码登录一次后长期有效）
+- **海外 4 平台**：YouTube（免登录）· TikTok · Facebook · X
+- **抓取与导出**：支持抓取标题、正文、作者、互动数、发布时间、IP 属地与链接；可选抓取评论表、下载图片视频（B站直接存为 MP4）；资料库自动按链接去重，一键导出表格（CSV / Excel）。
+- **静默后台运行**：平时不抢占屏幕，仅在需要人工扫码或拖动滑块时弹窗，完成后自动缩回，已抓数据不丢。
+- **可选 AI 整理（按需绑定）**：整理成表、归纳要点、对照原文核验来源（对不上原文的内容直接丢弃）。基础抓取、下载与导出**永久免费、无需订阅**；仅 AI 功能使用 `666 AI` 的每日免费额度或你自己的按量 Token。
+- **＋新增来源**：填入站点名称与网址，自动识别搜索框并试搜接通。
+
+---
+
+## 📸 真实界面预览
+
+![中文搜索界面](https://www.666gogogo.com/crawler/img/search-zh.png)
+![English Search UI](https://www.666gogogo.com/crawler/img/search-en.png)
+![Library Export](https://www.666gogogo.com/crawler/img/library-en.png)
+
+---
+
+## 🚀 安装与使用
+
+1. 前往 [Releases 页面](https://github.com/lixixiong999-prog/666gogogo/releases/tag/v1.0) 或 [官网下载页](https://www.666gogogo.com/crawler/) 下载 `666.Super.Crawler.exe`（Windows 10/11，无需管理员权限）。
+2. 校验 `SHA256` 一致后双击安装；本机装有 Chrome 或 Edge 即可使用。
+3. **首次打开填入在 `666gogogo.com` 免费注册领取的 API Key（`sk-` 开头）仅作身份校验**；基础抓取、下载和导出永久免费不扣费，仅可选 AI 整理/改写功能消耗额度（每日自带免费池）。
+
+---
+
+## 📝 更新日志（Changelog）
+
+- **`v1.0`（2026-11）**：首个公开版本上线——支持 11 大平台静默抓取、评论表、媒体下载、本地资料库去重导出、可选 AI 整理与多语言界面（中 / 英）。
+
+## 💬 问题反馈
+
+遇到安装、抓取或兼容性问题，请在本仓库 **[Issues](https://github.com/lixixiong999-prog/666gogogo/issues)** 提问，或通过 [官网联系页](https://www.666gogogo.com/contact.html) 联系。
+
+---
+
+## English Summary
+
+**666gogogo** is a free, **closed-source** Windows desktop tool for **personal, non-commercial** research, trend tracking, and content archiving across 11 major Chinese and global platforms (Xiaohongshu, Douyin, Kuaishou, Bilibili, Weibo, Zhihu, Tieba, YouTube, TikTok, Facebook, X).
+
+- **Local-first privacy**: All login cookies, scraped tables, and downloaded media stay strictly on your own PC (auto-cleaned after 7 days). Nothing is uploaded to our servers.
+- **No subscription**: Scraping, media saving, deduplication, and CSV export are free forever (first launch requires a free API key from `www.666gogogo.com` for verification only). Optional AI summary/rewrite uses your account quota.
+- **Verifiable & sandbox-friendly**: SHA256 `65C80BD0E28CD45D4F363B8EE6A3B03D9D6B0F318F840F97B79F1811200EF3B3` — check via PowerShell `Get-FileHash` and [VirusTotal](https://www.virustotal.com/gui/file/65C80BD0E28CD45D4F363B8EE6A3B03D9D6B0F318F840F97B79F1811200EF3B3). You may test inside Windows Sandbox or a VM first (see the included License Agreement).
+- **License**: Free for personal non-commercial use only. Closed-source. Modification, redistribution, commercial use, and reverse engineering are prohibited. © 2026 BLACKPHANTOM LLC.
